@@ -43,4 +43,7 @@ You can then create a rectangle in the center of the screen
 ###### Note: It will be created from the corner, unless you use a center rectangle with the G then V keyboard shortcut.
 The sketch should look something like this:
 
-<img width="1920" height="1106" alt="image" src="https://github.com/user-attachments/assets/4121e511-915f-49b1-b533-d502a6e4be4c" />
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/4121e511-915f-49b1-b533-d502a6e4be4c" />
+###### Note: My UI here is slightly modified from the default, as I use dark mode here and I moved the task panel to the right.
+
+Press the "Close" button in the task panel.
