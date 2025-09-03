@@ -1,0 +1,28 @@
+###### Important Note: This tutorial expects you to know the basics of CAD software (like sketches, extrusions, fillets, and etc.)
+This guide will show you how to create a rounded cube with this addon.
+
+To start, you need to create a new document.
+You can do this in FreeCAD be pressing Ctrl+N or, in the menu, select file -> new document.
+
+Now you need to open the Constraint Design workbench, which can be done by selecting it from the horizontal bar or from the dropdown at the top left of the UI (this depends on how you setup FreeCAD in preferences.)
+
+This is what your toolbar should look like:
+
+<img width="683" height="118" alt="image" src="https://github.com/user-attachments/assets/f1e0f277-f14d-403a-9962-4ca6f601ed8e" />
+
+Now you need to create a container for all of the features in your part (similar to how it works in the native design workbenches of FreeCAD.)
+To do this, press the red stair step shaped button (it will not have an arrow in front of it!)
+
+The container should be created in the Tree View (it should be called "PartContainer")
+
+By default, newly created Part Containers will be the "Active Object", which means that it is the part that you are actively editing, and any sketches, extrusions or other features that you create will be put inside of it.
+
+This is what your tree view (otherwise known as the model panel) will look like:
+
+<img width="263" height="466" alt="image" src="https://github.com/user-attachments/assets/7b11ddf0-82ef-4446-8ad4-0cfe0c69da83" />
+
+
+
+Now we need to create our first sketch. This can be done by pressing the "sketch" button in the toolbar.
+
+<img width="810" height="132" alt="image" src="https://github.com/user-attachments/assets/93676619-93e6-48ec-b8c5-c5bb1ac54685" />
