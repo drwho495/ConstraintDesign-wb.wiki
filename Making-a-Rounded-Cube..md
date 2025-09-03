@@ -23,6 +23,24 @@ This is what your tree view (otherwise known as the model panel) will look like:
 
 
 
-Now we need to create our first sketch. This can be done by pressing the "sketch" button in the toolbar.
+Now we need to make our first sketch. This can be done by pressing the "Create Sketch" button in the toolbar.
 
 <img width="810" height="132" alt="image" src="https://github.com/user-attachments/assets/93676619-93e6-48ec-b8c5-c5bb1ac54685" />
+
+
+After pressing this button, a sketch will appear in the newly made Part Container.
+There should be a blue checkmark by the container and sketch, you can press Ctrl+R (F5 on some installations) or the refresh button in the toolbar
+
+<img width="454" height="233" alt="image" src="https://github.com/user-attachments/assets/5a5bcd6d-fdd4-4bd7-94e7-9b83a2a24a47" />
+
+
+To open the sketch, double click it in the tree view. The sketcher workbench should open, and your view should orientate to the top (or XY) plane.
+To create the base rectangle of the Part, you can press G then R (not all at once!) on your keyboard, or you can press the rectangle button
+
+<img width="378" height="143" alt="image" src="https://github.com/user-attachments/assets/d76c5b44-e8f2-406e-bae3-798e96dbd99f" />
+
+You can then create a rectangle in the center of the screen
+###### Note: It will be created from the corner, unless you use a center rectangle with the G then V keyboard shortcut.
+The sketch should look something like this:
+
+<img width="1920" height="1106" alt="image" src="https://github.com/user-attachments/assets/4121e511-915f-49b1-b533-d502a6e4be4c" />
