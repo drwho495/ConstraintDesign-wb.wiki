@@ -44,6 +44,32 @@ You can then create a rectangle in the center of the screen
 The sketch should look something like this:
 
 <img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/4121e511-915f-49b1-b533-d502a6e4be4c" />
-###### Note: My UI here is slightly modified from the default, as I use dark mode here and I moved the task panel to the right.
+
+###### Note: My UI here is slightly modified from the default, as I use dark mode here and I moved the task panel to the right of the screen, instead of being above the model panel.
 
 Press the "Close" button in the task panel.
+
+Now we need to make our first extrusion.
+To start with this task, we need to select the sketch we just closed out of, and we need to press the "Create Extrusion" button.
+
+<img width="327" height="158" alt="image" src="https://github.com/user-attachments/assets/e0095084-ddbe-4b0c-aca2-1b0492942681" />
+
+A task panel should open up that will let you resize the extrusion to your liking. I will set it to 50mm.
+
+<img width="356" height="210" alt="image" src="https://github.com/user-attachments/assets/bb3cb6aa-d1e4-4417-87dd-b277600c12c1" />
+
+You can now press the "Update" button to see your changes propogate in the viewport.
+Now you can press the "Apply" button to finish creating this extrusion.
+
+#### The base cube has now been created!!! 🥳
+
+Onto the next step: Rounding the cube.
+The first thing to do is to create a fillet by pressing the "Create Fillet" button on your toolbar.
+
+<img width="456" height="202" alt="image" src="https://github.com/user-attachments/assets/6d0b2a77-3d2c-4ed8-9e2a-3a118003273c" />
+
+A new task panel should appear. This panel will contain a "widget" which lets you define which edges need to be round.
+Now you need to select each edge in the extrusion, and then press the "Update" button. This will update the viewport with the rounded shape and it will tell you if you missed any edges.
+
+Here is a video showing the process (the ui might be a little broken here... 😉)
+
