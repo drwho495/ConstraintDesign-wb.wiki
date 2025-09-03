@@ -1,3 +1,7 @@
+# What are the requirements for installing this Addon?
+You must use FreeCAD 1.0 or higher for this addon to work properly.
+The most recommended version to use with Constraint Design is 1.1dev, which can be found [here](https://github.com/FreeCAD/FreeCAD/releases) (the releases with names that start with "Development Build" and end with a date)
+
 # How do I install this Addon?
 There are two main ways to install Constraint Design for use in the FreeCAD platform,
 the recommended way is to use the Addon Manager. The other, more difficult, option is to
