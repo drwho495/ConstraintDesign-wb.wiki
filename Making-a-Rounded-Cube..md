@@ -73,3 +73,4 @@ Now you need to select each edge in the extrusion, and then press the "Update" b
 
 Here is a video showing the process (the ui might be a little broken here... 😉)
 
+https://github.com/user-attachments/assets/5dbfd046-6594-407f-8523-be4fb57b3233
